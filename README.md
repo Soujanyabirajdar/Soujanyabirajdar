@@ -14,7 +14,7 @@
 - 🔭 I'm currently working on an **Explainable AI framework for academic paper assessment and summarization**
 - 🌱 I'm currently learning **[e.g. deep learning, LLMs, MLOps]**
 - 📫 How to reach me: **soujanyabirajdar69@gmail.com**
-- ⚡ Fun fact: **[Always Iam very excited to learn new something!]**
+- ⚡ Fun fact: **[Always Iam very excited to learn something new!]**
 
 ---
 
