@@ -75,5 +75,7 @@
 </p>
 
 ---
+## My LeetCode Profile
+[Soujanya Birajdar on LeetCode](https://leetcode.com/u/Soujanya_birajdar/)
 
 <p align="center"><i>Thanks for visiting my profile! ⭐ Feel free to explore my repositories.</i></p>
