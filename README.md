@@ -100,8 +100,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Soujanyabirajdar&show_icons=true&theme=default" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Soujanyabirajdar&layout=compact" alt="Top languages" />
+  <a href="https://github.com/Soujanyabirajdar"><img src="https://img.shields.io/github/followers/Soujanyabirajdar?style=for-the-badge&logo=github&label=Followers" alt="Followers" /></a>
+  <a href="https://github.com/Soujanyabirajdar?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/Soujanyabirajdar&query=$.public_repos&label=Public%20Repos&style=for-the-badge&logo=github" alt="Public repos" /></a>
 </p>
 
 ---
