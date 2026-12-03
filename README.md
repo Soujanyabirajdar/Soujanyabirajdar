@@ -26,34 +26,15 @@
 
 ## 👩‍💻 About Me
 
-<table>
-<tr>
-<td width="60%" valign="top">
-
-🎓 Final-year **Computer Science & Engineering** student, Dr. Sri Sri Sri Shivakumar Mahaswamy College of Engineering
-
-🧠 Focused on **explainable AI, machine learning, deep learning, Generative AI, LLMs and RAG**
-
-🔍 Built an end-to-end framework that grades research papers, subjective answers and MCQ sheets, with a **SHAP explanation for every score**
-
-🌱 Currently learning **MLOps, AI agents and cloud deployment**
-
-💼 Looking for an **AI Engineer** role to build reliable, interpretable AI systems in Python
-
-</td>
-<td width="40%" valign="top">
-
-📍 **Bangalore, Karnataka, India**
-
-🗣️ **English** · **Kannada** · **Hindi**
-
-🏆 Hackathon: shortlisted among **50 teams**
-
-📜 **ISRO / IIRS** certificate in AI/ML for Hydroinformatics
-
-</td>
-</tr>
-</table>
+- 🎓 Final-year **Computer Science & Engineering** student at Dr. Sri Sri Sri Shivakumar Mahaswamy College of Engineering
+- 🧠 Focused on **explainable AI, machine learning, deep learning, Generative AI, LLMs and RAG**
+- 🔍 Built an end-to-end framework that grades research papers, subjective answers and MCQ sheets, with a **SHAP explanation for every score**
+- 🌱 Currently learning **MLOps, AI agents and cloud deployment**
+- 💼 Looking for an **AI Engineer** role to build reliable, interpretable AI systems in Python
+- 📍 Based in **Bangalore, Karnataka, India**
+- 🗣️ Languages: **English**, **Kannada**, **Hindi**
+- 🏆 Shortlisted among **50 teams** in a 12-hour hackathon
+- 📜 Certificate in AI/ML for Hydroinformatics from **ISRO / IIRS**
 
 ---
 
