@@ -106,6 +106,16 @@
 
 ---
 
+## 🧩 Problem Solving
+
+<p align="left">
+  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME"><img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Karla&ext=heatmap" alt="LeetCode stats" /></a>
+</p>
+
+<a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+
+---
+
 ## 📫 Connect With Me
 
 <p align="left">
